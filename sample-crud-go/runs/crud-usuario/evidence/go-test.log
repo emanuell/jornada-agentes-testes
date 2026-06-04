@@ -1,0 +1,3 @@
+?   	usuario-crud-go/cmd/server	[no test files]
+ok  	usuario-crud-go/internal/users	0.499s
+ok  	usuario-crud-go/tests/generated	0.277s

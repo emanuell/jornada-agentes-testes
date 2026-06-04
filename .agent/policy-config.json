@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "required_coverage_percent": 100,
+  "allowed_test_types": [
+    "E2E",
+    "INTERFACE",
+    "API",
+    "SECURIDADE",
+    "CONTRATO",
+    "ACESSIBILIDADE",
+    "PERFORMANCE",
+    "OBSERVABILIDADE"
+  ],
+  "execution_statuses": [
+    "PASS",
+    "FAIL",
+    "SKIPPED"
+  ],
+  "approval_status": "APROVADO",
+  "rejection_status": "REPROVADO"
+}
